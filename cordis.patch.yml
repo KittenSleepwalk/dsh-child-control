@@ -1,0 +1,5 @@
+# Local bundle layer for @kittensleepwalk/dsh-child-control.
+# The upstream package ships no dsh.bundle, so this layer mounts it once.
+- insert:
+    - id: dsh-child-control
+      name: "@kittensleepwalk/dsh-child-control"
